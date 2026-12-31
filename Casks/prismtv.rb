@@ -19,7 +19,7 @@ cask "prismtv" do
 
   postflight_steps do
     run "/usr/bin/xattr",
-        args: ["-dr", "com.apple.quarantine", "#{appdir}/PrismTV.app"]
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/PrismTV.app"]
   end
 
   zap trash: [
