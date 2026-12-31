@@ -1,6 +1,6 @@
 cask "prismtv" do
-  version "1.0.3"
-  sha256 "746f0905a1e94eb954d323ff7586bdc66a53c7fe58a9a31fb69be1d0ca2738b0"
+  version "1.0.4"
+  sha256 "a9b5595b65c9b4fbf74481c9afb2bfd1a7a2e25123b085c1103ae4a21bcb9c1d"
 
   url "https://github.com/JithendraNara/PrismTV/releases/download/v#{version}/PrismTV-#{version}-arm64.dmg"
   name "PrismTV"
