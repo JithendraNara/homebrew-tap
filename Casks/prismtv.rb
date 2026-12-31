@@ -4,7 +4,7 @@ cask "prismtv" do
 
   url "https://github.com/JithendraNara/PrismTV/releases/download/v#{version}/PrismTV-#{version}-arm64.dmg"
   name "PrismTV"
-  desc "Native macOS IPTV player with Metal neural upscaling"
+  desc "IPTV player with Liquid Glass UI and Metal neural upscaling"
   homepage "https://github.com/JithendraNara/PrismTV"
 
   livecheck do
@@ -13,11 +13,11 @@ cask "prismtv" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "PrismTV.app"
 
-  postflight do
+  postflight_steps do
     system_command "/usr/bin/xattr",
                    args: ["-dr", "com.apple.quarantine", "#{appdir}/PrismTV.app"]
   end
